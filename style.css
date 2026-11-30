@@ -1,0 +1,73 @@
+body {
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100 vh;
+  min-width: 100 vw;
+}
+
+.container {
+  width: 500px;
+  background-color: rgb(222, 233, 229);
+  height: 500px;
+  border-radius: 12px;
+}
+
+.container h1 {
+  text-align: center;
+  color: brown;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group input {
+  width: 50%;
+  padding: 5px;
+  border-style: none;
+  border-radius: 8px;
+  margin-left: 5px;
+}
+
+.form-group textarea {
+  width: 50%;
+  padding: 5px;
+  border-style: none;
+  border-radius: 8px;
+  margin-left: 5px;
+}
+
+.form-group button {
+  background-color: #a4daf7;
+  width: 70px;
+  height: 25px;
+  margin-left: 10px;
+  border-radius: 5px;
+  border-style: none;
+}
+
+.form-group span {
+  display: block;
+  color: #e74c3c;
+  font-size: 0.8em;
+  margin-top: 5px;
+  min-height: 1em;
+}
+
+.container ul {
+  list-style: none;
+  padding: 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.container ul li {
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
