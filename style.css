@@ -10,7 +10,7 @@ body {
 .container {
   width: 500px;
   background-color: rgb(222, 233, 229);
-  height: 500px;
+  height: auto;
   border-radius: 12px;
 }
 

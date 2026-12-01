@@ -10,8 +10,9 @@
   <body>
     <div class="container">
       <h1>Personal Blog</h1>
-      <form>
+      <form id="submission">
         <div class="form-group">
+          <h3>Title</h3>
           <input
             type="text"
             id="title"
@@ -23,16 +24,20 @@
           <span id="titleError"></span>
         </div>
         <div class="form-group">
+          <h3>Post blog</h3>
           <textarea
             id="blog"
             name="blog"
             rows="4"
             placeholder="Write the blog here"
+            minlength="20"
+            maxlength="500"
+            required
           ></textarea>
           <span id="blogError"></span>
         </div>
         <div class="form-group">
-          <button type="submit" id="btn">Post</button>
+          <button type="submit" id="btn">Add Post</button>
         </div>
       </form>
       <ul id="blogPost"></ul>
