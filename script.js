@@ -29,9 +29,36 @@ function displayPost() {
     title.textContent = postArr[i].titleInput;
     let content = document.createElement("p");
     content.textContent = postArr[i].textAreaInput;
+    let removeButton = document.createElement("button");
+    removeButton.textContent = "Remove";
+    removeButton.addEventListener("click", () => {
+      postArr.splice(i, 1);
+      displayPost();
+    });
+    let editButton = document.createElement("button");
+    editButton.textContent = "Edit";
+    editButton.addEventListener("click", () => {
+      let updatedTitle = prompt("Edit the title:", postArr[i].titleInput);
+      let updatedContent = prompt(
+        "Edit the content:",
+        postArr[i].textAreaInput,
+      );
+      if (
+        updatedTitle !== null &&
+        updatedContent !== null &&
+        updatedTitle.trim() !== "" &&
+        updatedContent.trim() !== ""
+      ) {
+        postArr[i].titleInput = updatedTitle;
+        postArr[i].textAreaInput = updatedContent;
+        displayPost();
+      }
+    });
 
     li.appendChild(title);
     li.appendChild(content);
+    li.appendChild(removeButton);
+    li.appendChild(editButton);
     blogPostList.appendChild(li);
   }
 }

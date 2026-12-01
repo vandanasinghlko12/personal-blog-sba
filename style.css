@@ -1,17 +1,22 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   padding: 15px;
   display: flex;
   justify-content: center;
-  align-items: center;
-  min-height: 100 vh;
-  min-width: 100 vw;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
 }
 
 .container {
-  width: 500px;
+  width: 100%;
+  max-width: 500px;
   background-color: rgb(222, 233, 229);
-  height: auto;
   border-radius: 12px;
+  padding: 20px;
 }
 
 .container h1 {
@@ -21,31 +26,41 @@ body {
 
 .form-group {
   margin-bottom: 15px;
+  width: 100%;
 }
 
-.form-group input {
-  width: 50%;
-  padding: 5px;
-  border-style: none;
+.form-group input,
+.form-group textarea {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
   border-radius: 8px;
-  margin-left: 5px;
+  font: inherit;
+}
+.form-group h3 {
+  color: #34443d;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  margin-top: 10px;
 }
 
 .form-group textarea {
-  width: 50%;
-  padding: 5px;
-  border-style: none;
-  border-radius: 8px;
-  margin-left: 5px;
+  resize: vertical;
 }
 
 .form-group button {
   background-color: #a4daf7;
-  width: 70px;
-  height: 25px;
-  margin-left: 10px;
+  padding: 8px 15px;
+  border: none;
   border-radius: 5px;
-  border-style: none;
+  cursor: pointer;
+}
+
+.form-group button:hover {
+  background-color: #79c4ed;
 }
 
 .form-group span {
@@ -58,16 +73,22 @@ body {
 
 .container ul {
   list-style: none;
-  padding: 0px;
+  padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 15px;
 }
 
 .container ul li {
   background-color: white;
-  padding: 20px;
+  padding: 15px;
   border: 1px solid #ddd;
   border-radius: 8px;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
 }
