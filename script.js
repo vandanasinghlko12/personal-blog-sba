@@ -43,6 +43,9 @@ submitForm.addEventListener("submit", (event) => {
     savePosts();
     // Display all blog posts on the webpage
     displayPost();
+    // clear the input fields after posting the blog
+    titleInput.value = "";
+    textAreaInput.value = "";
     alert("Post is added successfully");
   } else {
     alert("Please do required corrections");
